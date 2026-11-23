@@ -1,0 +1,134 @@
+{
+  "name": "MEGURU_Animasi",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "ratio": "16:9",
+  "tracks": [
+    {
+      "type": "video",
+      "items": [
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\00_judul.mp4",
+          "start": 0.0,
+          "duration": 3.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\01_turntable.mp4",
+          "start": 3.0,
+          "duration": 8.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\02_ekstruder.mp4",
+          "start": 11.0,
+          "duration": 5.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\03_shredder.mp4",
+          "start": 16.0,
+          "duration": 2.25,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\99_penutup.mp4",
+          "start": 18.25,
+          "duration": 3.0,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "items": [
+        {
+          "text": "MEGURU",
+          "start": 0.3,
+          "duration": 2.4,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "y": 0.62
+        },
+        {
+          "text": "Smart Solar-Powered Plastic Recycling",
+          "start": 0.5,
+          "duration": 2.2,
+          "fontSize": 10,
+          "color": "#B9E7EB",
+          "y": 0.74
+        },
+        {
+          "text": "Desain 3D mesin MEGURU",
+          "start": 3.3,
+          "duration": 7.4,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "y": 0.62
+        },
+        {
+          "text": "1900 × 800 × 2226 mm · rangka, kanopi surya, dan meja kerja",
+          "start": 3.5,
+          "duration": 7.2,
+          "fontSize": 10,
+          "color": "#B9E7EB",
+          "y": 0.74
+        },
+        {
+          "text": "Heater 3 zona & ekstruder",
+          "start": 11.3,
+          "duration": 4.4,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "y": 0.62
+        },
+        {
+          "text": "Pelelehan plastik 160–230 °C menuju nozzle dan cetakan",
+          "start": 11.5,
+          "duration": 4.2,
+          "fontSize": 10,
+          "color": "#B9E7EB",
+          "y": 0.74
+        },
+        {
+          "text": "Shredder dual shaft",
+          "start": 16.3,
+          "duration": 1.65,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "y": 0.62
+        },
+        {
+          "text": "Pencacahan plastik menjadi serpihan seragam ± 5 mm",
+          "start": 16.5,
+          "duration": 1.45,
+          "fontSize": 10,
+          "color": "#B9E7EB",
+          "y": 0.74
+        },
+        {
+          "text": "Komponen utama",
+          "start": 18.55,
+          "duration": 2.4,
+          "fontSize": 16,
+          "color": "#FFFFFF",
+          "y": 0.62
+        },
+        {
+          "text": "Hopper · pre-cleaning · shredder · ekstruder · timbangan · panel surya",
+          "start": 18.75,
+          "duration": 2.2,
+          "fontSize": 10,
+          "color": "#B9E7EB",
+          "y": 0.74
+        }
+      ]
+    }
+  ]
+}

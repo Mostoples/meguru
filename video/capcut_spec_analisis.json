@@ -1,0 +1,140 @@
+{
+  "name": "MEGURU_Analisis_Kebutuhan",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "ratio": "16:9",
+  "tracks": [
+    {
+      "type": "video",
+      "items": [
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_00.mp4",
+          "start": 0.0,
+          "duration": 4.1,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_01.mp4",
+          "start": 4.1,
+          "duration": 3.9,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_02.mp4",
+          "start": 8.0,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_03.mp4",
+          "start": 11.667,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_04.mp4",
+          "start": 15.333,
+          "duration": 3.4,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_05.mp4",
+          "start": 18.733,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_06.mp4",
+          "start": 22.4,
+          "duration": 3.9,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_07.mp4",
+          "start": 26.3,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_08.mp4",
+          "start": 29.967,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_09.mp4",
+          "start": 33.633,
+          "duration": 3.433,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_10.mp4",
+          "start": 37.067,
+          "duration": 3.433,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_11.mp4",
+          "start": 40.5,
+          "duration": 3.9,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_12.mp4",
+          "start": 44.4,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_13.mp4",
+          "start": 48.067,
+          "duration": 3.667,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_14.mp4",
+          "start": 51.733,
+          "duration": 3.433,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_15.mp4",
+          "start": 55.167,
+          "duration": 3.2,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_16.mp4",
+          "start": 58.367,
+          "duration": 4.133,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\video\\_build\\shot_17.mp4",
+          "start": 62.5,
+          "duration": 4.8,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    }
+  ]
+}

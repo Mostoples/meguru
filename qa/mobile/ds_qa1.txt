@@ -1,0 +1,50 @@
+Berikut daftar masalah tata letak nyata per gambar (390px, tema neumorphism putih-biru):
+
+**01-landing.jpg**
+- Atas: logo "MEGURU" di kiri atas terpotong tepi kiri (huruf M terpangkas).
+- Atas: tombol "Masuk" di kanan atas terpotong tepi kanan.
+- Atas: ikon gambar di dalam kartu "292 W" tampak sebagai kotak kosong/ikon rusak (placeholder).
+- Atas: ikon di kartu "205 °C" tampak sebagai kotak kosong/ikon rusak.
+- Tengah: ikon pada baris navigasi bawah (Beranda, Mesin, Platform, Panduan, Riset) tampak sebagai kotak kosong/ikon rusak.
+- Bawah: kartu "MGR-B2 - FINAL" dan "MGR-A" terpotong tepi bawah layar.
+
+**02-login.jpg**
+- Atas: logo "MEGURU" di kiri atas terpotong tepi kiri.
+- Atas: tombol "← Beranda" di kanan atas terpotong tepi kanan.
+- Tengah: gambar di dalam lingkaran neumorphism tampak sebagai kotak kosong/ikon rusak (placeholder).
+- Bawah: tombol "Masuk" terpotong tepi bawah layar.
+
+**03-mesin.jpg**
+- Atas: logo "MEGURU" di kiri atas terpotong tepi kiri.
+- Atas: tombol "Masuk" di kanan atas terpotong tepi kanan.
+- Tengah: ikon pada baris navigasi bawah tampak sebagai kotak kosong/ikon rusak.
+- Bawah: gambar "Tampak 3/4" dan "Tampak depan" terpotong tepi bawah layar.
+
+**04-platform.jpg**
+- Atas: logo "MEGURU" di kiri atas terpotong tepi kiri.
+- Atas: tombol "Masuk" di kanan atas terpotong tepi kanan.
+- Atas: ikon gambar di kanan atas (dekat tombol Masuk) tampak sebagai kotak kosong/ikon rusak.
+- Tengah: label "Layar Dashboard" dan "Layar Kontrol" tampak sebagai kotak kosong/ikon rusak.
+- Tengah: ikon pada baris navigasi bawah tampak sebagai kotak kosong/ikon rusak.
+- Tengah: teks "Kontrol" di kanan terpotong tepi kanan.
+- Bawah: kartu "Monitoring real-time" terpotong tepi bawah layar.
+
+**05-guide-publik.jpg**
+- Atas: logo "MEGURU" di kiri atas terpotong tepi kiri.
+- Atas: ikon gambar di kanan atas (dekat tombol Masuk) tampak sebagai kotak kosong/ikon rusak.
+- Bawah: ikon pada baris navigasi bawah tampak sebagai kotak kosong/ikon rusak.
+
+**06-about-publik.jpg**
+- Atas: logo "MEGURU" di kiri atas terpotong tepi kiri.
+- Atas: ikon gambar di kanan atas (dekat tombol Masuk) tampak sebagai kotak kosong/ikon rusak.
+- Bawah: ikon pada baris navigasi bawah tampak sebagai kotak kosong/ikon rusak.
+- Bawah: teks paragraf "environment, potentially causing soil" terpotong tepi bawah layar.
+
+**10-dashboard.jpg**
+- Atas: logo/ikon di kiri atas terpotong tepi kiri.
+- Atas: tombol "Notifikasi" di kanan atas terpotong tepi kanan.
+- Atas: ikon pada kartu "Suhu nozle (Z3)" dan "Daya surya" tampak sebagai kotak kosong/ikon rusak.
+- Atas: ikon pada kartu "Baterai" dan "Timbangan" tampak sebagai kotak kosong/ikon rusak.
+- Tengah: ikon pada baris navigasi bawah (Beranda, Energi, Produksi, Menu) tampak sebagai kotak kosong/ikon rusak.
+- Tengah: label "L" di kanan baris navigasi terpotong tepi kanan.
+- Bawah: grafik "Heater 3 zona" terpotong tepi bawah layar.

@@ -1,0 +1,520 @@
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+05:20:33 | INFO: Starting glTF 2.0 export
+05:20:33 | INFO: Extracting primitive: Cylinder.023
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.045
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.014
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.008
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cylinder.007
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.037
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cylinder.005
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cylinder.004
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: filamen_jalur
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.016
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.043
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cylinder.024
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cylinder.025
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cylinder.026
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: hopper
+05:20:33 | INFO: Primitives created: 1
+05:20:33 | INFO: Extracting primitive: Cube.007
+05:20:33 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.003
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.002
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.017
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.019
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.021
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.023
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.025
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.027
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.029
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.031
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.033
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.018
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.020
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.022
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.024
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.026
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.028
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.030
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.032
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.034
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.015
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.027
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.042
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.046
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cone
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.040
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: penampung
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bh1
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bh2
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bh3
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bh4
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bh5
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bh6
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bv1
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bv2
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_bv3
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_cells
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kanan_frame
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bh1
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bh2
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bh3
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bh4
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bh5
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bh6
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bv1
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bv2
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_bv3
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_cells
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: pv_kiri_frame
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.003
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.001
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.002
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.041
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.005
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.004
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.008
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.001
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.031
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.039
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.038
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.044
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.006
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.013
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.011
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.010
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.036
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cube.035
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.010
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.011
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.012
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.013
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.014
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.015
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.009
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.017
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.018
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.019
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.020
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.021
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.022
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.016
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.030
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.029
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Extracting primitive: Cylinder.028
+05:20:34 | INFO: Primitives created: 1
+05:20:34 | INFO: Draco encoder: Encoding mesh barrel.
+05:20:34 | INFO: Draco encoder: Encoding mesh baterai.
+05:20:34 | INFO: Draco encoder: Encoding mesh bezel_layar.
+05:20:34 | INFO: Draco encoder: Encoding mesh bingkai_jendela.
+05:20:34 | INFO: Draco encoder: Encoding mesh cincin_daya.
+05:20:34 | INFO: Draco encoder: Encoding mesh cincin_tutup.
+05:20:34 | INFO: Draco encoder: Encoding mesh estop.
+05:20:34 | INFO: Draco encoder: Encoding mesh estop_cincin.
+05:20:34 | INFO: Draco encoder: Encoding mesh filamen_jalur.
+05:20:34 | INFO: Draco encoder: Encoding mesh garis_tegak.
+05:20:34 | INFO: Draco encoder: Encoding mesh gearbox_ekstruder.
+05:20:34 | INFO: Draco encoder: Encoding mesh heater_0.
+05:20:34 | INFO: Draco encoder: Encoding mesh heater_1.
+05:20:34 | INFO: Draco encoder: Encoding mesh heater_2.
+05:20:34 | INFO: Draco encoder: Encoding mesh hopper.
+05:20:34 | INFO: Draco encoder: Encoding mesh kaca_jendela.
+05:20:34 | INFO: Draco encoder: Encoding mesh kasing_atas.
+05:20:34 | INFO: Draco encoder: Encoding mesh kasing_bawah.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_0.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_1.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_2.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_3.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_4.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_5.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_6.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_7.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kanan_8.
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 162 vertices, 468 indices, raw size: 6120, encoded size: 1308, compression ratio: 4.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2689, compression ratio: 5.26
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2675, compression ratio: 5.29
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2459, compression ratio: 5.76
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 130 vertices, 372 indices, raw size: 4904, encoded size: 1262, compression ratio: 3.89
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2231, compression ratio: 6.34
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 130 vertices, 372 indices, raw size: 4904, encoded size: 1264, compression ratio: 3.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 130 vertices, 372 indices, raw size: 4904, encoded size: 1263, compression ratio: 3.88
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 45 vertices, 168 indices, raw size: 1776, encoded size: 476, compression ratio: 3.73
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2220, compression ratio: 6.37
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 216 vertices, 324 indices, raw size: 7560, encoded size: 1459, compression ratio: 5.18
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 162 vertices, 468 indices, raw size: 6120, encoded size: 1479, compression ratio: 4.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 162 vertices, 468 indices, raw size: 6120, encoded size: 1479, compression ratio: 4.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 162 vertices, 468 indices, raw size: 6120, encoded size: 1479, compression ratio: 4.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 56 vertices, 84 indices, raw size: 1512, encoded size: 450, compression ratio: 3.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2479, compression ratio: 5.71
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1716 vertices, 9060 indices, raw size: 72776, encoded size: 10945, compression ratio: 6.65
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 1798 vertices, 9252 indices, raw size: 75816, encoded size: 11690, compression ratio: 6.49
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order:05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_0.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_1.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_2.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_3.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_4.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_5.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_6.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_7.
+05:20:34 | INFO: Draco encoder: Encoding mesh kisi_kiri_8.
+05:20:34 | INFO: Draco encoder: Encoding mesh layar.
+05:20:34 | INFO: Draco encoder: Encoding mesh motor_ekstruder.
+05:20:34 | INFO: Draco encoder: Encoding mesh motor_shredder.
+05:20:34 | INFO: Draco encoder: Encoding mesh mppt.
+05:20:34 | INFO: Draco encoder: Encoding mesh nozzle.
+05:20:34 | INFO: Draco encoder: Encoding mesh palang_pv.
+05:20:34 | INFO: Draco encoder: Encoding mesh penampung.
+05:20:34 | INFO: Draco encoder: Encoding mesh plinth.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bh1.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bh2.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bh3.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bh4.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bh5.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bh6.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bv1.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bv2.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_bv3.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_cells.
+ no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 116 vertices, 564 indices, raw size: 4840, encoded size: 1039, compression ratio: 4.66
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2398, compression ratio: 5.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 130 vertices, 372 indices, raw size: 4904, encoded size: 1253, compression ratio: 3.91
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 216 vertices, 324 indices, raw size: 7560, encoded size: 1440, compression ratio: 5.25
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2754, compression ratio: 5.14
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 130 vertices, 372 indices, raw size: 4904, encoded size: 1391, compression ratio: 3.53
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2556, compression ratio: 5.54
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 56 vertices, 84 indices, raw size: 1512, encoded size: 447, compression ratio: 3.38
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2786, compression ratio: 5.08
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 232, compression ratio: 2.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 232, compression ratio: 2.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 232, compression ratio: 2.79
+DracoEncoder | Preserve triangle or05:20:34 | INFO: Draco encoder: Encoding mesh pv_kanan_frame.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bh1.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bh2.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bh3.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bh4.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bh5.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bh6.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bv1.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bv2.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_bv3.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_cells.
+05:20:34 | INFO: Draco encoder: Encoding mesh pv_kiri_frame.
+05:20:34 | INFO: Draco encoder: Encoding mesh roda_270.0_230.0.
+05:20:34 | INFO: Draco encoder: Encoding mesh roda_270.0_-230.0.
+05:20:34 | INFO: Draco encoder: Encoding mesh roda_-270.0_230.0.
+05:20:34 | INFO: Draco encoder: Encoding mesh roda_-270.0_-230.0.
+05:20:34 | INFO: Draco encoder: Encoding mesh rumah_shredder.
+05:20:34 | INFO: Draco encoder: Encoding mesh sabuk_cahaya.
+05:20:34 | INFO: Draco encoder: Encoding mesh sabuk_trim.
+05:20:34 | INFO: Draco encoder: Encoding mesh spray_bar.
+05:20:34 | INFO: Draco encoder: Encoding mesh strip_lantai.
+05:20:34 | INFO: Draco encoder: Encoding mesh tangki_air.
+05:20:34 | INFO: Draco encoder: Encoding mesh tiang_pv_320.0.
+05:20:34 | INFO: Draco encoder: Encoding mesh tiang_pv_-320.0.
+05:20:34 | INFO: Draco encoder: Encoding mesh timbangan.
+05:20:34 | INFO: Draco encoder: Encoding mesh tombol_daya.
+05:20:34 | INFO: Draco encoder: Encoding mesh gagang_pintu.
+der: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 218, compression ratio: 2.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 220, compression ratio: 2.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 171, compression ratio: 3.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 232, compression ratio: 2.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 232, compression ratio: 2.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 232, compression ratio: 2.79
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 218, compression ratio: 2.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 24 vertices, 36 indices, raw size: 648, encoded size: 220, compression ratio: 2.95
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 114 vertices, 324 indices, raw size: 4296, encoded size: 1138, compression ratio: 3.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 114 vertices, 324 indices, raw size: 4296, encoded size: 1138, compression ratio: 3.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 114 vertices, 324 indices, raw size: 4296, encoded size: 1138, compression ratio: 3.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 114 vertices, 324 indices, raw size: 4296, encoded size: 1138, compression ratio: 3.78
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2490, compression ratio: 5.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 534 vertices, 2916 indices, raw size: 22920, encoded size: 3125, compression ratio: 7.33
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 534 vertices, 2916 indices, raw size: 22920, encoded size: 3282, compression ratio: 6.98
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 82 vertices, 228 indices, raw size: 3080, encoded size: 736, compression ratio: 4.18
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2318, compression ratio: 6.11
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 146 vertices, 420 indices, raw size: 5512, encoded size: 1336, compression ratio: 4.13
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2550, compression ratio: 5.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2550, compression ratio: 5.55
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2609, compression ratio: 5.42
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 130 vertices, 372 indices, raw size: 4904, encoded size: 1264, compression ratio: 3.88
+DracoEncoder | Preserve triangle order: 05:20:34 | INFO: Draco encoder: Encoding mesh kaca_pintu.
+05:20:34 | INFO: Draco encoder: Encoding mesh pintu.
+05:20:34 | INFO: Draco encoder: Encoding mesh pegangan_tutup.
+05:20:34 | INFO: Draco encoder: Encoding mesh tutup.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_0_0.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_0_1.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_0_2.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_0_3.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_0_4.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_0_5.
+05:20:34 | INFO: Draco encoder: Encoding mesh poros_0.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_1_0.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_1_1.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_1_2.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_1_3.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_1_4.
+05:20:34 | INFO: Draco encoder: Encoding mesh pisau_1_5.
+05:20:34 | INFO: Draco encoder: Encoding mesh poros_1.
+05:20:34 | INFO: Draco encoder: Encoding mesh flens_spool_-90.
+05:20:34 | INFO: Draco encoder: Encoding mesh flens_spool_-170.
+05:20:34 | INFO: Draco encoder: Encoding mesh spool.
+05:20:34 | INFO: Finished glTF 2.0 export in 0.7173187732696533 s
+
+GLB C:\Users\mosto\Desktop\meguru\public\assets\3d\varian-b2.glb 237 KB
+DONE
+no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2690, compression ratio: 5.26
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2399, compression ratio: 5.90
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 600 vertices, 2640 indices, raw size: 24480, encoded size: 4824, compression ratio: 5.07
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 332 vertices, 1764 indices, raw size: 14152, encoded size: 2746, compression ratio: 5.15
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 534 vertices, 2916 indices, raw size: 22920, encoded size: 3836, compression ratio: 5.97
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 98 vertices, 276 indices, raw size: 3688, encoded size: 920, compression ratio: 4.01
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 34 vertices, 84 indices, raw size: 1256, encoded size: 469, compression ratio: 2.68
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 98 vertices, 276 indices, raw size: 3688, encoded size: 920, compression ratio: 4.01
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 194 vertices, 564 indices, raw size: 7336, encoded size: 1683, compression ratio: 4.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 194 vertices, 564 indices, raw size: 7336, encoded size: 1683, compression ratio: 4.36
+DracoEncoder | Preserve triangle order: no
+DracoEncoder | Encoded 194 vertices, 564 indices, raw size: 7336, encoded size: 1688, compression ratio: 4.35
+
+Blender quit

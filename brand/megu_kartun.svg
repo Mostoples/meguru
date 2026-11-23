@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Megu, maskot MEGURU (gaya kartun tosca-merah)">
+  <!-- Megu versi kartun: palet Tosca #58D7D4 / Tosca tua #17A9A3 / Merah #EF2E2E / Putih, garis tinta #0F3A3E -->
+  <defs>
+    <clipPath id="badanClip"><rect x="112" y="268" width="176" height="150" rx="48"/></clipPath>
+  </defs>
+  <g stroke="#0F3A3E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- bayangan -->
+    <ellipse cx="200" cy="472" rx="104" ry="13" fill="#0F3A3E" opacity=".12" stroke="none"/>
+    <!-- kaki -->
+    <rect x="138" y="408" width="48" height="52" rx="20" fill="#17A9A3"/>
+    <rect x="214" y="408" width="48" height="52" rx="20" fill="#17A9A3"/>
+    <!-- lengan kiri (bawah) -->
+    <path d="M120 318 C88 330 76 356 80 384" fill="none" stroke-width="22"/>
+    <path d="M120 318 C88 330 76 356 80 384" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+    <circle cx="80" cy="392" r="20" fill="#58D7D4"/>
+    <!-- lengan kanan (melambai) -->
+    <path d="M280 316 C318 300 332 268 330 236" fill="none" stroke-width="22"/>
+    <path d="M280 316 C318 300 332 268 330 236" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+    <circle cx="330" cy="224" r="22" fill="#58D7D4"/>
+    <path d="M318 196 l-6 -14 M332 192 l0 -15 M346 198 l7 -13" stroke-width="5"/>
+    <!-- badan -->
+    <rect x="112" y="268" width="176" height="150" rx="48" fill="#FFFFFF"/>
+    <g clip-path="url(#badanClip)" stroke="none" fill="#58D7D4" opacity=".55">
+      <path d="M100 330 q30 -30 60 0 t60 0 t60 0 t60 0 v14 q-30 -30 -60 0 t-60 0 t-60 0 t-60 0z"/>
+      <path d="M100 380 q30 -30 60 0 t60 0 t60 0 t60 0 v14 q-30 -30 -60 0 t-60 0 t-60 0 t-60 0z"/>
+    </g>
+    <rect x="112" y="268" width="176" height="150" rx="48" fill="none"/>
+    <!-- lencana hati daur ulang di dada -->
+    <circle cx="200" cy="342" r="36" fill="#EF2E2E"/>
+    <path d="M200 362 c-22 -14 -30 -26 -24 -36 c5 -9 18 -9 24 2 c6 -11 19 -11 24 -2 c6 10 -2 22 -24 36z" fill="#FFFFFF" stroke-width="5"/>
+    <!-- leher -->
+    <rect x="176" y="250" width="48" height="26" rx="10" fill="#17A9A3"/>
+    <!-- topi panel surya -->
+    <path d="M196 70 v-18 M204 70 v-18" stroke-width="6"/>
+    <path d="M118 52 L282 52 L262 18 L138 18 Z" fill="#17A9A3"/>
+    <path d="M170 18 L164 52 M200 18 v34 M230 18 L236 52 M128 35 H272" stroke="#58D7D4" stroke-width="4"/>
+    <!-- kepala -->
+    <rect x="86" y="66" width="228" height="194" rx="72" fill="#FFFFFF"/>
+    <!-- motif ombak di sisi kepala -->
+    <path d="M98 120 q14 12 0 24 q-14 12 0 24" fill="none" stroke="#58D7D4" stroke-width="8"/>
+    <path d="M302 120 q-14 12 0 24 q14 12 0 24" fill="none" stroke="#58D7D4" stroke-width="8"/>
+    <!-- layar wajah -->
+    <rect x="118" y="98" width="164" height="130" rx="48" fill="#17A9A3"/>
+    <!-- mata -->
+    <ellipse cx="168" cy="154" rx="17" ry="22" fill="#FFFFFF" stroke-width="5"/>
+    <ellipse cx="232" cy="154" rx="17" ry="22" fill="#FFFFFF" stroke-width="5"/>
+    <circle cx="172" cy="158" r="8" fill="#0F3A3E" stroke="none"/>
+    <circle cx="236" cy="158" r="8" fill="#0F3A3E" stroke="none"/>
+    <circle cx="175" cy="152" r="3" fill="#FFFFFF" stroke="none"/>
+    <circle cx="239" cy="152" r="3" fill="#FFFFFF" stroke="none"/>
+    <!-- pipi & mulut -->
+    <ellipse cx="140" cy="190" rx="13" ry="8" fill="#EF2E2E" stroke="none" opacity=".85"/>
+    <ellipse cx="260" cy="190" rx="13" ry="8" fill="#EF2E2E" stroke="none" opacity=".85"/>
+    <path d="M182 192 q18 22 36 0 z" fill="#EF2E2E" stroke-width="5"/>
+  </g>
+</svg>

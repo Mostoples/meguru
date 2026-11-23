@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>MEGURU — Style Board Kartun</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --tosca: #58D7D4; --tosca-tua: #17A9A3; --merah: #EF2E2E; --putih: #FFFFFF; --tinta: #0F3A3E; --muda: #E6F8F7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1600px; height: 1000px; background: var(--putih); font-family: "Nunito", sans-serif; color: var(--tinta); overflow: hidden; position: relative; }
+  .motif { position: absolute; opacity: .9; }
+  h1, h2, .wm { font-family: "Fredoka", sans-serif; }
+  .grid { position: absolute; inset: 40px; display: grid; grid-template-columns: 560px 1fr 420px; grid-template-rows: 300px 1fr; gap: 28px; }
+  .kartu { background: var(--putih); border: 4px solid var(--tinta); border-radius: 28px; padding: 22px 26px; position: relative; box-shadow: 8px 8px 0 var(--tosca); }
+  .label { font-family: "Fredoka"; font-weight: 600; font-size: 15px; letter-spacing: .12em; color: var(--tosca-tua); text-transform: uppercase; }
+  /* wordmark */
+  .wm { font-weight: 700; font-size: 132px; line-height: .9; color: var(--merah); letter-spacing: -2px;
+    -webkit-text-stroke: 6px var(--tinta); paint-order: stroke fill; text-shadow: 6px 6px 0 var(--tosca); }
+  .tagline { font-family: "Fredoka"; font-weight: 600; font-size: 30px; color: var(--tosca-tua); margin-top: 8px; }
+  .tagline b { color: var(--merah); }
+  /* palet */
+  .palet { display: flex; gap: 18px; margin-top: 14px; }
+  .sw { width: 112px; } .sw div { height: 92px; border-radius: 22px; border: 4px solid var(--tinta); }
+  .sw p { margin: 8px 0 0; font-weight: 800; font-size: 15px; } .sw small { font-weight: 700; color: #4a6f72; font-size: 13px; }
+  /* badge */
+  .badge { width: 230px; height: 230px; border-radius: 50%; border: 5px solid var(--tinta); background: var(--muda); position: relative;
+    display: grid; place-items: center; overflow: hidden; }
+  .badge .huruf { font-family: "Fredoka"; font-weight: 700; color: var(--merah); font-size: 64px; line-height: .78; text-align: center;
+    -webkit-text-stroke: 4px var(--tinta); paint-order: stroke fill; position: relative; z-index: 2; }
+  .badge .daur { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--tosca-tua);
+    border: 4px solid var(--tinta); vertical-align: middle; margin-left: 4px; }
+  .mascot img { width: 100%; }
+  .pose { display: flex; gap: 10px; align-items: flex-end; }
+  .ui { display: flex; flex-direction: column; gap: 16px; }
+  .tombol { font-family: "Fredoka"; font-weight: 600; font-size: 22px; padding: 14px 24px; border-radius: 999px; border: 4px solid var(--tinta);
+    background: var(--merah); color: #fff; box-shadow: 0 6px 0 var(--tinta); display: inline-block; }
+  .tombol.t { background: var(--tosca); color: var(--tinta); }
+  .chip { display: inline-block; font-family: "Fredoka"; font-weight: 600; padding: 8px 16px; border-radius: 999px; background: var(--muda);
+    border: 3px solid var(--tosca-tua); color: var(--tosca-tua); margin-right: 8px; }
+  .kartu-ui { border: 4px solid var(--tinta); border-radius: 22px; padding: 14px 18px; background: var(--muda); display: flex; gap: 14px; align-items: center; }
+  .kartu-ui .angka { font-family: "Fredoka"; font-weight: 700; font-size: 38px; color: var(--merah); -webkit-text-stroke: 2px var(--tinta); paint-order: stroke fill; }
+  ul { margin: 8px 0 0; padding-left: 20px; font-weight: 700; font-size: 16px; line-height: 1.55; }
+</style>
+</head>
+<body>
+  <!-- motif ombak abstrak (terinspirasi motif lengan PDH) -->
+  <svg class="motif" style="right:-40px; bottom:-60px; width:520px" viewBox="0 0 400 300">
+    <g fill="none" stroke="#58D7D4" stroke-width="22" stroke-linecap="round" opacity=".35">
+      <path d="M20 60 q40 -50 80 0 t80 0 t80 0 t80 0"/><path d="M20 130 q40 -50 80 0 t80 0 t80 0 t80 0"/>
+      <path d="M20 200 q40 -50 80 0 t80 0 t80 0 t80 0"/><path d="M20 270 q40 -50 80 0 t80 0 t80 0 t80 0"/>
+    </g>
+  </svg>
+  <div class="grid">
+    <!-- wordmark -->
+    <section class="kartu" style="grid-column: 1 / 3;">
+      <div class="label">Konsep visual baru · gaya kartun</div>
+      <div style="display:flex; align-items:center; gap:40px; margin-top:6px">
+        <div>
+          <div class="wm">meguru</div>
+          <div class="tagline">Turning <b>Waste</b> into <b>Worth</b></div>
+        </div>
+        <div class="badge">
+          <svg style="position:absolute; inset:0" viewBox="0 0 230 230"><g fill="none" stroke="#58D7D4" stroke-width="12" stroke-linecap="round" opacity=".7">
+            <path d="M-10 40 q30 -26 60 0 t60 0 t60 0 t60 0"/><path d="M-10 196 q30 -26 60 0 t60 0 t60 0 t60 0"/>
+            <path d="M20 70 q-18 22 0 44 t0 44"/><path d="M210 70 q18 22 0 44 t0 44"/></g></svg>
+          <div class="huruf">me<br>gu<span class="daur"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L5 13.2"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7L19 13"/><path d="M14 16l-3 3 3 3"/><path d="M8.3 13.6 7 7.6 2.5 9.2"/><path d="m7 7.6 3.7-6.4a1.8 1.8 0 0 1 3.1 0L16 5"/><path d="M15.8 11.3 17 5l-6 1.7"/></svg></span><br>ru</div>
+        </div>
+      </div>
+    </section>
+    <!-- maskot -->
+    <section class="kartu mascot" style="grid-row: 1 / 3; grid-column: 3;">
+      <div class="label">Maskot · Megu</div>
+      <img src="megu_kartun.svg" alt="Megu" style="width:330px; display:block; margin: 6px auto 0">
+      <ul>
+        <li>Robot kartun berwujud menara MEGURU</li>
+        <li>Topi panel surya · wajah layar · hati daur ulang</li>
+        <li>Garis tinta tebal, warna rata, pipi merah</li>
+      </ul>
+    </section>
+    <!-- palet -->
+    <section class="kartu">
+      <div class="label">Palet warna</div>
+      <div class="palet">
+        <div class="sw"><div style="background:#58D7D4"></div><p>Tosca</p><small>#58D7D4 · utama</small></div>
+        <div class="sw"><div style="background:#17A9A3"></div><p>Tosca tua</p><small>#17A9A3 · aksen</small></div>
+        <div class="sw"><div style="background:#EF2E2E"></div><p>Merah</p><small>#EF2E2E · sorotan</small></div>
+        <div class="sw"><div style="background:#FFFFFF"></div><p>Putih</p><small>#FFFFFF · dasar</small></div>
+      </div>
+      <div style="margin-top:22px; display:flex; gap:18px; align-items:center">
+        <div class="sw" style="width:112px"><div style="background:#0F3A3E; height:60px"></div><p>Tinta</p><small>#0F3A3E · garis</small></div>
+        <ul style="margin:0">
+          <li>Putih 60% · tosca 30% · merah 10%</li>
+          <li>Merah hanya untuk sorotan &amp; tombol utama</li>
+          <li>Garis tepi tinta tebal 4–6 px</li>
+        </ul>
+      </div>
+    </section>
+    <!-- penerapan -->
+    <section class="kartu ui">
+      <div class="label">Huruf &amp; penerapan</div>
+      <div style="font-family:Fredoka; font-weight:700; font-size:36px">Fredoka <span style="font-weight:500; font-size:22px; color:#4a6f72">— judul, angka, tombol</span></div>
+      <div style="font-weight:800; font-size:22px">Nunito <span style="font-weight:500; font-size:18px; color:#4a6f72">— teks isi yang mudah dibaca</span></div>
+      <div><span class="tombol">Mulai daur ulang</span>&nbsp;&nbsp;<span class="tombol t">Tanya Megu</span></div>
+      <div><span class="chip">HDPE</span><span class="chip">LDPE</span><span class="chip">PP</span></div>
+      <div class="kartu-ui"><img src="megu_kartun.svg" width="64" alt=""><div><div style="font-family:Fredoka; font-weight:600">Plastik terselamatkan</div><div class="angka">12,4 kg</div></div>
+        <span style="margin-left:auto; font-weight:700; color:#4a6f72; font-size:13px">contoh kartu UI · data ilustrasi</span></div>
+    </section>
+  </div>
+</body>
+</html>

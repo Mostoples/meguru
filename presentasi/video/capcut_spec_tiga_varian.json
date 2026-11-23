@@ -1,0 +1,119 @@
+{
+  "name": "MEGURU_Tiga_Varian",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "ratio": "16:9",
+  "tracks": [
+    {
+      "type": "video",
+      "items": [
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\00_judul.mp4",
+          "start": 0.0,
+          "duration": 3.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\kartu_A.mp4",
+          "start": 3.0,
+          "duration": 2.542,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\A_01_turntable.mp4",
+          "start": 5.542,
+          "duration": 8.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\A_02_ekstruder.mp4",
+          "start": 13.542,
+          "duration": 5.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\A_03_shredder.mp4",
+          "start": 18.542,
+          "duration": 5.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\A_04_exploded.mp4",
+          "start": 23.542,
+          "duration": 6.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\kartu_B.mp4",
+          "start": 29.542,
+          "duration": 2.542,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\B_01_turntable.mp4",
+          "start": 32.083,
+          "duration": 6.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\B_02_modul.mp4",
+          "start": 38.083,
+          "duration": 4.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\B_03_exploded.mp4",
+          "start": 42.083,
+          "duration": 5.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\kartu_C.mp4",
+          "start": 47.083,
+          "duration": 2.542,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\C_01_turntable.mp4",
+          "start": 49.625,
+          "duration": 6.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\C_02_modul.mp4",
+          "start": 55.625,
+          "duration": 4.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\C_03_exploded.mp4",
+          "start": 59.625,
+          "duration": 5.0,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "path": "C:\\Users\\mosto\\Desktop\\meguru\\presentasi\\video\\klip\\99_penutup.mp4",
+          "start": 64.625,
+          "duration": 3.0,
+          "width": 1920,
+          "height": 1080
+        }
+      ]
+    }
+  ]
+}

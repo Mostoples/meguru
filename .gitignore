@@ -1,0 +1,41 @@
+node_modules/
+.firebase/
+*.log
+__pycache__/
+
+# --- standar repo Mersif (rekap I2ASPO) ---
+# Kredensial & data pribadi
+.env*
+**/secrets/
+**/*service-account*.json
+surat/
+dispen_web/
+# Cache & dependensi
+**/node_modules/
+.firebase/
+**/__pycache__/
+*.pyc
+*.log
+*.blend1
+~$*
+# Frame & render mentah (bisa dibangun ulang, ukuran GB)
+**/frames*/
+**/_frames/
+**/render/
+**/renders/
+**/seq/
+**/_build/
+**/_qa/
+cad/blender/usecase/out/
+cad/blender/anim/
+cad/blender/aura/out/
+presentasi/build/
+# File >20MB (video final/.blend; simpan di Drive atau hosting)
+/video/MEGURU_Analisis_Kebutuhan.mp4
+/cad/blender/usecase/assets/karakter.blend
+/video/SMANSA/VID_20260918_132258549.mp4
+/cad/blender/usecase/assets/siswi_bob/model.glb
+/video/MEGURU_Analisis_Kebutuhan_ringkas.mp4
+/video/SMANSA/VID_20260918_132122156.mp4
+# Rekaman mentah dokumentasi siswa
+video/SMANSA/

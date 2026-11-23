@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Form Analisis Kebutuhan — MEGURU</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm 9mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Calibri", "Segoe UI", Arial, sans-serif; color: #0b2a30; font-size: 9.6pt; line-height: 1.25; }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2.5px solid #0b7f8a; padding-bottom: 7px; }
+  .head h1 { margin: 0; font-size: 15pt; letter-spacing: -.02em; }
+  .head .sub { font-size: 9pt; color: #4f6f75; margin-top: 2px; }
+  .brand { text-align: right; font-size: 9pt; color: #4f6f75; }
+  .brand b { display: block; font-size: 14pt; color: #0b7f8a; letter-spacing: .06em; }
+  .intro { background: #eef8f9; border: 1px solid #cfe9ec; border-radius: 6px; padding: 5px 9px; font-size: 8.8pt; margin: 7px 0 4px; }
+  h2 { font-size: 9.8pt; margin: 9px 0 3px; color: #0b7f8a; text-transform: uppercase; letter-spacing: .06em; }
+  h2 span { display: inline-block; width: 17px; height: 17px; line-height: 17px; text-align: center; background: #0b7f8a; color: #fff; border-radius: 4px; font-size: 9pt; margin-right: 6px; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 2.2px 4px; vertical-align: bottom; }
+  .lbl { width: 34%; color: #37585e; }
+  .fill { border-bottom: 1px dotted #7fa3a9; }
+  .box { border: 1px solid #b9d5d9; border-radius: 5px; padding: 5px 8px; }
+  .opt { display: inline-block; margin-right: 11px; white-space: nowrap; }
+  .cb { display: inline-block; width: 10px; height: 10px; border: 1.2px solid #0b7f8a; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+  .lines div { border-bottom: 1px dotted #7fa3a9; height: 15px; }
+  .rate td { text-align: center; font-size: 9pt; padding: 2.6px 4px; }
+  .rate th { background: #0b7f8a; color: #fff; font-size: 8.4pt; padding: 3px; font-weight: 600; }
+  .rate td:first-child { text-align: left; }
+  .rate tr td { border-bottom: 1px solid #dbeaec; }
+  .sign { margin-top: 10px; display: flex; justify-content: space-between; font-size: 9.5pt; }
+  .sign div { text-align: center; width: 45%; }
+  .sign .line { margin: 34px auto 4px; width: 74%; border-bottom: 1px solid #0b2a30; }
+  .foot { margin-top: 7px; border-top: 1px solid #dbeaec; padding-top: 5px; font-size: 8pt; color: #7d979b; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div>
+      <h1>Form Analisis Kebutuhan</h1>
+      <div class="sub">MEGURU — Smart Solar-Powered Multi-Stage Plastic Recycling Machine<br>Berbasis Kerangka Circular Economy 5.0</div>
+    </div>
+    <div class="brand"><b>MEGURU</b>No. Form: AK-01 / 2026<br>Tanggal: ____ / ____ / 2026</div>
+  </div>
+
+  <div class="intro">
+    Untuk menggali kebutuhan calon pengguna MEGURU (sekolah, bank sampah, TPS3R/DLH, UMKM daur ulang)
+    sebagai dasar penentuan spesifikasi mesin dan fitur aplikasi. Beri tanda <b>✓</b> pada kotak atau tulis pada titik-titik.
+  </div>
+
+  <h2><span>1</span>Identitas Responden</h2>
+  <table>
+    <tr><td class="lbl">Nama</td><td class="fill"></td><td class="lbl" style="width:22%">Jabatan / peran</td><td class="fill"></td></tr>
+    <tr><td class="lbl">Instansi / lembaga</td><td class="fill"></td><td class="lbl">No. HP / email</td><td class="fill"></td></tr>
+    <tr><td class="lbl">Alamat lokasi</td><td class="fill" colspan="3"></td></tr>
+    <tr><td class="lbl">Kategori</td><td colspan="3">
+      <span class="opt"><i class="cb"></i>Sekolah</span>
+      <span class="opt"><i class="cb"></i>Bank sampah</span>
+      <span class="opt"><i class="cb"></i>TPS3R / DLH</span>
+      <span class="opt"><i class="cb"></i>UMKM daur ulang</span>
+      <span class="opt"><i class="cb"></i>Lainnya: <span style="display:inline-block;width:90px;border-bottom:1px dotted #7fa3a9"></span></span>
+    </td></tr>
+  </table>
+
+  <h2><span>2</span>Kondisi Pengelolaan Sampah Plastik Saat Ini</h2>
+  <table>
+    <tr><td class="lbl">Perkiraan sampah plastik terkumpul</td><td class="fill" style="width:18%"></td><td style="width:8%">kg / hari</td>
+        <td class="lbl" style="width:16%">Sudah dipilah?</td>
+        <td><span class="opt"><i class="cb"></i>Sudah</span><span class="opt"><i class="cb"></i>Sebagian</span><span class="opt"><i class="cb"></i>Belum</span></td></tr>
+    <tr><td class="lbl">Jenis plastik dominan</td><td colspan="4">
+      <span class="opt"><i class="cb"></i>PET (1)</span><span class="opt"><i class="cb"></i>HDPE (2)</span>
+      <span class="opt"><i class="cb"></i>LDPE (4)</span><span class="opt"><i class="cb"></i>PP (5)</span>
+      <span class="opt"><i class="cb"></i>PS (6)</span><span class="opt"><i class="cb"></i>Campur</span></td></tr>
+    <tr><td class="lbl">Penanganan saat ini</td><td colspan="4">
+      <span class="opt"><i class="cb"></i>Dijual ke pengepul</span><span class="opt"><i class="cb"></i>Dibuang ke TPA</span>
+      <span class="opt"><i class="cb"></i>Dibakar</span><span class="opt"><i class="cb"></i>Didaur ulang sendiri</span></td></tr>
+    <tr><td class="lbl">Kendala utama</td><td class="fill" colspan="4"></td></tr>
+  </table>
+
+  <h2><span>3</span>Kebutuhan Mesin</h2>
+  <div class="box">
+    <table>
+      <tr><td class="lbl">Kapasitas yang diharapkan</td><td class="fill" style="width:15%"></td><td style="width:10%">kg / hari</td>
+          <td class="lbl" style="width:20%">Ketersediaan listrik</td>
+          <td><span class="opt"><i class="cb"></i>PLN stabil</span><span class="opt"><i class="cb"></i>Sering padam</span><span class="opt"><i class="cb"></i>Terbatas</span></td></tr>
+      <tr><td class="lbl">Produk yang paling dibutuhkan</td><td colspan="4">
+        <span class="opt"><i class="cb"></i>Filamen 3D (Ø1,75 mm)</span>
+        <span class="opt"><i class="cb"></i>Lembaran plastik</span>
+        <span class="opt"><i class="cb"></i>Batang / profil padat</span>
+        <span class="opt"><i class="cb"></i>Cacahan (biji plastik)</span></td></tr>
+      <tr><td class="lbl">Ruang tersedia (P × L × T)</td><td class="fill" colspan="2"></td>
+          <td class="lbl">Jumlah operator</td><td class="fill"></td></tr>
+      <tr><td class="lbl">Sumber air untuk pencucian</td>
+          <td colspan="4"><span class="opt"><i class="cb"></i>Tersedia</span><span class="opt"><i class="cb"></i>Terbatas</span><span class="opt"><i class="cb"></i>Tidak ada</span>
+          <span class="opt" style="margin-left:18px">Perkiraan anggaran: Rp <span style="display:inline-block;width:120px;border-bottom:1px dotted #7fa3a9"></span></span></td></tr>
+    </table>
+  </div>
+
+  <h2><span>4</span>Kebutuhan Aplikasi — Tingkat Kepentingan</h2>
+  <table class="rate">
+    <tr><th style="text-align:left">Fitur</th><th style="width:11%">1<br>Tidak perlu</th><th style="width:11%">2</th><th style="width:11%">3</th><th style="width:11%">4</th><th style="width:11%">5<br>Sangat perlu</th></tr>
+    <tr><td>Monitoring suhu & proses real-time</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Kontrol jarak jauh (start / jeda / stop darurat)</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Notifikasi gangguan & jadwal perawatan</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Pencatatan produksi & laporan (ekspor data)</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Pemantauan energi surya & hemat listrik</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Laporan dampak lingkungan (plastik & CO₂)</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+    <tr><td>Panduan pemilahan plastik untuk edukasi</td><td>○</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>
+  </table>
+
+  <h2><span>5</span>Harapan, Kekhawatiran & Kesediaan Uji Coba</h2>
+  <div class="grid2">
+    <div>
+      <div style="font-size:9.5pt;color:#37585e;margin-bottom:3px">Harapan / fitur tambahan yang diinginkan</div>
+      <div class="lines"><div></div><div></div></div>
+    </div>
+    <div>
+      <div style="font-size:9.5pt;color:#37585e;margin-bottom:3px">Kekhawatiran (keamanan, biaya, perawatan, bau/asap)</div>
+      <div class="lines"><div></div><div></div></div>
+    </div>
+  </div>
+  <table style="margin-top:6px">
+    <tr><td class="lbl">Bersedia menjadi lokasi uji coba?</td>
+        <td><span class="opt"><i class="cb"></i>Ya</span><span class="opt"><i class="cb"></i>Perlu diskusi lanjut</span><span class="opt"><i class="cb"></i>Belum</span></td>
+        <td class="lbl" style="width:17%;white-space:nowrap">Waktu memungkinkan</td><td class="fill" style="width:20%"></td></tr>
+  </table>
+
+  <div class="sign">
+    <div>Responden<div class="line"></div>( ______________________ )</div>
+    <div>Petugas Survei / Tim MEGURU<div class="line"></div>( ______________________ )</div>
+  </div>
+
+  <div class="foot">
+    <span>Tim Peneliti MEGURU · SMA N 4 · SMAN 1 Surakarta</span>
+    <span>Form AK-01 · Data hanya digunakan untuk keperluan penelitian</span>
+  </div>
+</body>
+</html>

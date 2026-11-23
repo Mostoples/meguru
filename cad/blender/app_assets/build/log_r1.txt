@@ -1,0 +1,10 @@
+00:07.765  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\battery.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\battery.png
+00:11.031  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\bottle.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\bottle.png
+00:14.375  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\emblem.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\emblem.png
+DONE
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit

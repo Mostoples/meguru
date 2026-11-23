@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Megu — Asisten Suara MEGURU</title>
+  <link rel="icon" href="megu.svg">
+  <style>
+    :root { --bg: #04101f; --kartu: rgba(255,255,255,.06); --garis: rgba(255,255,255,.12); --tinta: #eaf2ff; --redup: #93a6c4; --biru: #2f7bff; --cyan: #7fd0ff; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: radial-gradient(1200px 700px at 50% 0%, #0f2a55 0%, var(--bg) 60%); color: var(--tinta);
+      font-family: "Segoe UI", system-ui, sans-serif; }
+    body { display: flex; flex-direction: column; height: 100dvh; }
+    header { display: flex; align-items: center; gap: 10px; padding: 12px 18px; }
+    header b { font-size: 17px; } header span { color: var(--redup); font-size: 13px; }
+    header button { margin-left: auto; }
+    main { flex: 1; display: grid; grid-template-columns: minmax(260px, 38%) 1fr; gap: 18px; padding: 0 18px 18px; min-height: 0; }
+    .panggung { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+    .megu { width: min(300px, 60vw); position: relative; }
+    .megu img { width: 100%; display: block; transition: transform .3s; }
+    .megu .aura { position: absolute; inset: 10% 5% 0; border-radius: 50%; background: radial-gradient(circle, rgba(47,123,255,.45), transparent 65%);
+      filter: blur(10px); opacity: .25; transition: opacity .3s, transform .3s; z-index: -1; }
+    body[data-s="mendengar"] .aura { opacity: .6; animation: napas 2.2s ease-in-out infinite; }
+    body[data-s="bicara"] .aura { opacity: .95; animation: denyut .45s ease-in-out infinite; }
+    body[data-s="bicara"] .megu img { animation: angguk .6s ease-in-out infinite; }
+    body[data-s="berpikir"] .aura, body[data-s="menyambung"] .aura { opacity: .5; animation: napas 1s ease-in-out infinite; }
+    @keyframes napas { 50% { transform: scale(1.08); } }
+    @keyframes denyut { 50% { transform: scale(1.18); } }
+    @keyframes angguk { 50% { transform: translateY(-4px) rotate(1deg); } }
+    #status { color: var(--cyan); font-size: 15px; min-height: 20px; text-align: center; }
+    #mic { width: 84px; height: 84px; border-radius: 50%; border: 0; background: var(--biru); color: #fff; cursor: pointer;
+      box-shadow: 0 10px 40px rgba(47,123,255,.5); display: grid; place-items: center; transition: transform .15s, background .2s; }
+    #mic:hover { transform: scale(1.05); } #mic svg { width: 36px; height: 36px; }
+    body.aktif #mic { background: #e5484d; box-shadow: 0 10px 40px rgba(229,72,77,.5); }
+    .petunjuk { color: var(--redup); font-size: 13px; text-align: center; max-width: 320px; }
+    .obrolan { display: flex; flex-direction: column; min-height: 0; background: var(--kartu); border: 1px solid var(--garis); border-radius: 18px; }
+    #log { flex: 1; overflow: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .b { max-width: 85%; padding: 10px 14px; border-radius: 16px; line-height: 1.45; font-size: 15px; white-space: pre-wrap; }
+    .b.u { align-self: flex-end; background: var(--biru); border-bottom-right-radius: 4px; }
+    .b.m { align-self: flex-start; background: rgba(255,255,255,.1); border-bottom-left-radius: 4px; }
+    .b.sem { opacity: .7; }
+    .contoh { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 10px; }
+    .contoh button { font-size: 13px; }
+    form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--garis); }
+    input { flex: 1; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--garis); background: rgba(0,0,0,.25); color: var(--tinta); font: inherit; }
+    button { padding: 9px 14px; border-radius: 12px; border: 1px solid var(--garis); background: rgba(255,255,255,.08); color: var(--tinta); font: inherit; cursor: pointer; }
+    button.utama { background: var(--biru); border-color: var(--biru); }
+    .galat { color: #ff8b8b; }
+    /* mode mini (panel di dalam app / game) */
+    body.mini header span, body.mini .petunjuk { display: none; }
+    body.mini main { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 10px; padding: 0 12px 12px; }
+    body.mini .panggung { flex-direction: row; gap: 14px; }
+    body.mini .megu { width: 92px; } body.mini #mic { width: 64px; height: 64px; }
+    body.mini #status { text-align: left; flex: 1; }
+    @media (max-width: 760px) { main { grid-template-columns: 1fr; grid-template-rows: auto 1fr; } .megu { width: 150px; } }
+  </style>
+</head>
+<body data-s="siap">
+  <header>
+    <img src="megu.svg" alt="" width="30">
+    <div><b>Megu</b> <span>Asisten suara MEGURU · Gemini</span></div>
+    <button id="tutup" hidden>Tutup ✕</button>
+  </header>
+  <main>
+    <section class="panggung">
+      <div class="megu"><div class="aura"></div><img src="megu.svg" alt="Megu"></div>
+      <div id="status">Tekan mikrofon untuk mulai bicara</div>
+      <button id="mic" aria-label="Mulai / berhenti bicara">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12Z"/></svg>
+      </button>
+      <p class="petunjuk">Tekan mikrofon lalu bicara seperti mengobrol; tekan lagi untuk memotong Megu. Tanya apa saja: tentang MEGURU, status mesin, atau pengetahuan umum.</p>
+    </section>
+    <section class="obrolan">
+      <div id="log"></div>
+      <div class="contoh" id="contoh">
+        <button>Apa itu MEGURU?</button><button>Kenapa PET tidak diproses?</button>
+        <button>Berapa suhu mesin sekarang?</button><button>Jelaskan ekonomi sirkular</button>
+      </div>
+      <form id="form"><input id="teks" placeholder="Atau ketik pertanyaan…" autocomplete="off"><button class="utama">Kirim</button></form>
+    </section>
+  </main>
+  <script type="module">
+    import { MeguAI, bisaSuara } from "./megu-ai.js?v=5";
+    const q = new URLSearchParams(location.search);
+    if (q.has("mini")) document.body.classList.add("mini");
+    if (window.parent !== window) { const t = document.getElementById("tutup"); t.hidden = false; t.onclick = () => { megu.berhenti(); parent.postMessage("megu-tutup", "*"); }; }
+    const $ = (s) => document.querySelector(s), log = $("#log");
+    const TEKS = { siap: "Tekan mikrofon untuk mulai bicara", menyambung: "Menyambung ke Megu…", mendengar: "Megu mendengarkan… silakan bicara",
+      bicara: "Megu menjawab… (tekan untuk memotong)", berpikir: "Megu berpikir…" };
+    if (!bisaSuara) TEKS.siap = "Browser ini belum mendukung suara — ketik pertanyaanmu";
+    $("#status").textContent = TEKS.siap;
+    const gelembung = { u: null, m: null };
+    function tambah(siapa, teks, final) {
+      let el = gelembung[siapa];
+      if (!el) { el = document.createElement("div"); el.className = "b " + siapa; log.appendChild(el); gelembung[siapa] = el; }
+      el.textContent = teks; el.classList.toggle("sem", !final);
+      if (final) gelembung[siapa] = null;
+      log.scrollTop = log.scrollHeight;
+    }
+    function galat(e) {
+      console.error(e);
+      const m = String(e?.message || "");
+      const pesan = e?.name === "NotAllowedError" ? "Izin mikrofon ditolak. Izinkan mikrofon di browser, atau ketik pertanyaanmu."
+        : e?.name === "TidakDidukung" ? m
+        : /403|permission|app check|not been used|disabled/i.test(m) ? "Layanan AI Megu belum aktif. Hubungi admin MEGURU."
+        : /429|quota|RESOURCE_EXHAUSTED/i.test(m) ? "Megu sedang ramai dipakai (kuota habis). Coba lagi sebentar lagi ya."
+        : "Megu sedang tidak bisa dihubungi. Periksa internet lalu coba lagi.";
+      const el = document.createElement("div"); el.className = "b m galat"; el.textContent = pesan; log.appendChild(el);
+      log.scrollTop = log.scrollHeight;
+    }
+    const megu = new MeguAI({
+      status: (s) => { document.body.dataset.s = s; $("#status").textContent = TEKS[s] || s; document.body.classList.toggle("aktif", megu?.aktif); },
+      dengar: (t, f) => t && tambah("u", t, f),
+      jawab: (t, f) => t && tambah("m", t, f),
+      galat: (e) => { galat(e); document.body.classList.toggle("aktif", megu.aktif); },
+    });
+    $("#mic").onclick = async () => {
+      if (megu.bicara) { megu.potong(); if (megu.aktif) megu._dengar(); return; }   // potong Megu, langsung dengar lagi
+      if (megu.aktif) { await megu.berhenti(); document.body.classList.remove("aktif"); return; }
+      try { document.body.classList.add("aktif"); await megu.mulaiSuara(); }
+      catch (e) { document.body.classList.remove("aktif"); megu.aktif = false; document.body.dataset.s = "siap"; $("#status").textContent = TEKS.siap; galat(e); }
+    };
+    async function kirim(t) {
+      t = t.trim(); if (!t) return;
+      megu.potong();
+      try { await megu.kirimTeks(t, true); } catch (e) { galat(e); document.body.dataset.s = "siap"; $("#status").textContent = TEKS.siap; }
+    }
+    $("#form").onsubmit = (e) => { e.preventDefault(); const t = $("#teks").value; $("#teks").value = ""; kirim(t); };
+    $("#contoh").onclick = (e) => { if (e.target.tagName === "BUTTON") kirim(e.target.textContent); };
+    speechSynthesis?.getVoices();   // muat daftar suara lebih awal
+    window.__megu = megu;
+  </script>
+</body>
+</html>

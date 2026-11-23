@@ -1,0 +1,42 @@
+00:07.610  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\leaf.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\leaf.png
+00:09.000  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\recycle.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\recycle.png
+00:10.391  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\chart.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\chart.png
+00:11.782  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\control.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\control.png
+00:13.219  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\gauge.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\gauge.png
+00:14.750  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\user.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\user.png
+00:16.110  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\phone.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\phone.png
+00:17.797  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\bottle.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\bottle.png
+00:19.188  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\co2.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\co2.png
+00:20.469  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\coin.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\coin.png
+00:21.782  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\blueprint.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\blueprint.png
+00:23.000  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\shield.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\shield.png
+00:23.985  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\loader.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\loader.png
+00:25.282  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_pellets.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_pellets.png
+00:26.360  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_torus.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_torus.png
+00:27.375  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_ring.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_ring.png
+00:28.266  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_sphere.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_sphere.png
+00:29.360  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_pill.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_pill.png
+00:30.500  render           | Saved: 'C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_cube.png'
+RENDER C:\Users\mosto\Desktop\meguru\cad\blender\app_assets\build\still\deco_cube.png
+DONE
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+
+Blender quit
